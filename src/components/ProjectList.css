@@ -1,0 +1,21 @@
+.project-list {
+  background: white;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.project-list input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid black;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

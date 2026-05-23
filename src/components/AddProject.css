@@ -1,0 +1,37 @@
+.form {
+  background: white;
+  border: 2px solid black;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.form h2 {
+  margin-bottom: 20px;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid black;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.form button {
+  padding: 10px 30px;
+  border: none;
+  background: #ffd000;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  border: 2px solid black;
+}

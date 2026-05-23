@@ -1,0 +1,15 @@
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: black;
+  background: #ffd000;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
